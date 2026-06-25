@@ -1,0 +1,8 @@
+this is a simple project for understanding java concepts.
+The main menu of this project is ,like it has some features of 
+Add student , View student , Search student , delete student ,exit 
+And holds some concepts in java like 
+*Encapsulation
+*ArrayList
+*Looping 
+*Exception Handling 
