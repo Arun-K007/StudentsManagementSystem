@@ -6,3 +6,4 @@ And holds some concepts in java like
 *ArrayList
 *Looping 
 *Exception Handling 
+26-06-26(today i completed this simple project and still i have to understand something like where encasulation is used and how deletion method works)
